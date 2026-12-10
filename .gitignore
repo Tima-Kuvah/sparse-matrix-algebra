@@ -1,0 +1,8 @@
+.idea/
+.vscode/
+build/
+cmake-build-*/
+*.exe
+/example_out.txt
+/nistir5935.pdf
+/КТ C_C++ 26. Sparse Matrix.pdf
