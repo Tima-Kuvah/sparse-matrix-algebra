@@ -19,11 +19,11 @@ ctest --test-dir build -C Release --output-on-failure
 Пример для PowerShell после сборки генератором Visual Studio.
 
 ```powershell
-.\build\Release\first_laba.exe '*' build/product.mtx tests/data/square.mtx tests/data/rectangular.mtx
+.\build\Release\sparse_matrix.exe '*' build/product.mtx tests/data/square.mtx tests/data/rectangular.mtx
 Get-Content build/product.mtx
 ```
 
-С генератором Ninja путь к программе на Windows — `build/first_laba.exe`, на Linux — `build/first_laba`. Файл результата содержит следующие записи.
+С генератором Ninja путь к программе на Windows — `build/sparse_matrix.exe`, на Linux — `build/sparse_matrix`. Файл результата содержит следующие записи.
 
 ```text
 %%MatrixMarket matrix coordinate real general
@@ -39,7 +39,7 @@ Get-Content build/product.mtx
 ### Аргументы командной строки
 
 ```text
-first_laba <оператор> <выходной файл> <матрица A> [второй входной файл]
+sparse_matrix <оператор> <выходной файл> <матрица A> [второй входной файл]
 ```
 
 | Оператор | Операция | Второй входной файл |
